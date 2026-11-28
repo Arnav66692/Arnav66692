@@ -2,7 +2,7 @@
 
 I build ML systems and the tools that check them. Most of my work is inference, evaluation and agent reliability, plus hackathon apps that real people can open and use.
 
-Every project below has a README with what was measured, what failed and how to run it.
+
 
 ## Featured
 
